@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#000000">
+<title>Happy Birthday Shivani 💗 — Project Blossom V3</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Great+Vibes&family=Inter:wght@300;400;500;600&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="app">
+
+<section id="scene1" class="scene intro active">
+  <canvas id="introCanvas"></canvas>
+  <div class="intro-glow"></div>
+  <div class="intro-message" id="introMessage">
+    <div class="intro-title" id="introTitle"></div>
+    <div class="intro-special" id="introSpecial"></div>
+    <div class="intro-subtitle" id="introSubtitle"></div>
+  </div>
+  <div class="intro-skip-hint">A little universe, made for you</div>
+  <button class="continue-btn hidden" id="introNext">Begin the surprise ✨</button>
+</section>
+
+<section id="scene2" class="scene gift-scene">
+  <div class="blossom-bg" id="blossomBg"></div>
+  <div class="petal-layer"></div>
+  <div class="gift-heading">A Little <span>Something</span><br>Wrapped With Love</div>
+  <div class="gift-zone" id="giftZone">
+    <div class="gift-shadow"></div>
+    <div class="gift-box" id="giftBox">
+      <div class="box-lid"></div><div class="box-body"></div>
+      <div class="ribbon-v"></div><div class="ribbon-h"></div>
+      <div class="bow"><i></i><i></i><b></b></div>
+    </div>
+    <div class="gift-hint">Tap the gift to open it</div>
+  </div>
+  <div class="reveal-frame" id="revealFrame">
+    <div class="frame-ornament o1">✦</div><div class="frame-ornament o2">✦</div>
+    <div class="luxury-frame">
+      <div class="frame-inner">
+        <img src="images/shivani.jpg" alt="Shivani">
+      </div>
+    </div>
+    <div class="frame-caption">A beautiful existence. A beautiful soul. 💗</div>
+  </div>
+  <button class="continue-btn hidden" id="giftNext">Continue ✨</button>
+</section>
+
+<section id="scene3" class="scene existence">
+  <div class="velvet-stars"></div>
+  <div class="existence-orbit"></div>
+  <div class="existence-photo">
+    <div class="photo-aura"></div>
+    <div class="photo-frame">
+      <img src="images/shivani.jpg" alt="Shivani">
+    </div>
+  </div>
+  <div class="existence-copy">
+    <div class="eyebrow">A BEAUTIFUL EXISTENCE</div>
+    <h1>Happiest Birthday Shivani <span>💓🫂</span></h1>
+    <div class="born">Born · 24 August 2008 · 6:00 AM</div>
+    <div class="counter" id="counter">
+      <div><b id="years">0</b><small>Years</small></div>
+      <div><b id="days">0</b><small>Days</small></div>
+      <div><b id="hours">0</b><small>Hours</small></div>
+      <div><b id="minutes">0</b><small>Minutes</small></div>
+      <div><b id="seconds">0</b><small>Seconds</small></div>
+    </div>
+    <p>Every second of your existence has become a little piece of the world worth celebrating. ✨</p>
+  </div>
+  <button class="continue-btn hidden existence-next" id="existNext">Open our story 📖</button>
+</section>
+
+<section id="scene4" class="scene book-scene">
+  <div class="book-atmosphere"></div>
+  <div class="book-header">Our Beautiful Journey</div>
+  <button class="open-book-btn" id="openBookBtn">Open the book 📖</button>
+  <div class="book-wrap" id="bookWrap">
+    <div class="book-shadow"></div>
+    <div class="book-cover" id="bookCover">
+      <div class="cover-inside">
+        <div class="cover-line">A story written by chance,<br>kept by the heart.</div>
+        <div class="cover-heart">♥</div>
+        <div class="cover-small">FOR SHIVANI · WITH LOVE</div>
+      </div>
+    </div>
+    <div class="book-open" id="bookOpen">
+      <div class="page left">
+        <div class="page-border"></div>
+        <div class="page-content" id="bookLeftContent"></div>
+      </div>
+      <div class="page right">
+        <div class="page-border"></div>
+        <div class="page-content" id="bookRightContent"></div>
+        <div class="writing-feather" id="bookFeather">🪶</div>
+      </div>
+    </div>
+  </div>
+  <button class="letter-skip" id="bookSkip">Skip letter →</button>
+  <div class="book-controls hidden" id="bookControls">
+    <button class="round-btn" id="bookPrev">‹</button>
+    <span id="bookCount">1 / 1</span>
+    <button class="pill-btn" id="bookNext">Next page ›</button>
+  </div>
+  <button class="continue-btn hidden" id="bookDone">Continue to the letter 💌</button>
+</section>
+
+<section id="scene5" class="scene letter-scene">
+  <div class="letter-bg"></div>
+  <div class="letter-stage">
+    <div class="letter-envelope">💌</div>
+    <article class="letter-paper" id="letterPaper">
+      <div class="letter-border"></div>
+      <div class="letter-title">Birthday Letter</div>
+      <div class="letter-greeting">Happy Birthday, Shivani ❤️</div>
+      <div class="letter-scroll" id="letterScroll">
+        <div class="letter-body" id="letterBody"></div>
+      </div>
+      <div class="writing-feather letter-feather" id="letterFeather">🪶</div>
+      <div class="letter-scroll-hint">Scroll gently to continue ↓</div>
+    </article>
+  </div>
+  <button class="letter-skip" id="letterSkip">Skip letter →</button>
+  <div class="letter-controls hidden" id="letterControls">
+    <button class="round-btn" id="letterPrev">‹</button>
+    <span id="letterCount">1 / 2</span>
+    <button class="pill-btn" id="letterNext">Read on ›</button>
+  </div>
+  <button class="continue-btn hidden" id="letterDone">Make a wish 🎂</button>
+</section>
+
+<section id="scene6" class="scene cake-scene">
+  <canvas id="cakeStars"></canvas>
+  <div class="cake-title">Happiest Birthday Shivani <span>💓🫂</span></div>
+  <div class="cake-stage">
+    <div class="cake-glow"></div>
+    <div class="cake-plate"></div>
+    <div class="cake" id="cake">
+      <div class="tier tier-bottom"></div><div class="tier tier-top"></div>
+      <div class="icing-drips"></div>
+      <div class="cake-decoration d1">✦</div><div class="cake-decoration d2">♥</div><div class="cake-decoration d3">✦</div>
+      <div class="candles-18">
+        <div class="num-candle"><span>1</span><i></i></div>
+        <div class="num-candle"><span>8</span><i></i></div>
+      </div>
+      <div class="flame f1"></div><div class="flame f2"></div>
+      <div class="cake-cut"></div>
+    </div>
+    <div class="knife" id="knife" aria-label="Cut the cake" role="button"><span>🔪</span></div>
+  </div>
+  <div class="cake-hint" id="cakeHint">Drag the knife across the cake ✨</div>
+  <button class="continue-btn hidden" id="cakeDone">See the stars 🌌</button>
+</section>
+
+<section id="scene7" class="scene constellation">
+  <canvas id="constellation"></canvas>
+  <div class="constellation-bday" id="starBirthday">Happy Birthday</div>
+  <div class="constellation-caption" id="starCaption"></div>
+</section>
+
+<section id="scene8" class="scene finale">
+  <div class="ending-blossoms" aria-hidden="true">
+    <span>🌸</span><span>🌷</span><span>🌺</span><span>🪻</span>
+    <span>🌸</span><span>🌷</span><span>🌺</span><span>🪻</span>
+  </div>
+  <div class="ending-content">
+    <div class="ending-title" id="finalSub">Thank You For Being In My Life 💗🫂</div>
+  </div>
+  <button class="continue-btn hidden" id="relive">Relive the journey ↺</button>
+</section>
+
+</main>
+<script src="config.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
